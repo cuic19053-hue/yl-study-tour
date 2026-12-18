@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:20](https://raw.githubusercontent.com/cuic19053-hue/yl-study-tour/main/media/demo.mp4)**　教室坐得下，为什么还超时？
+
+[![点击观看 15 研学线路策划 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-study-tour/main/media/demo.mp4)
+
+00:00 核对人数　·　00:30 调整人手　·　00:49 补齐工具
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-study-tour/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **15 · 场地够，老师和材料够吗**　打开项目后按 Alt + T。把现场老师从 2 人改为 1 人，查看场地未满时的时间缺口。
 
 合成样例核对　72 人从 3 轮 70 分钟变为 6 轮 145 分钟，超时 60 分钟。试算可导出并在本机复算，不改写业务单据。
